@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# local database
+*.sqlite3
+db.sqlite3
+
+# python
+__pycache__/
+*.py[cod]
+
+# virtualenv
+venv/
+.venv/
+env/
+
+# uploads and build output
+media/
+staticfiles/
+
+# editors and OS
+.idea/
+*.swp
+Thumbs.db
